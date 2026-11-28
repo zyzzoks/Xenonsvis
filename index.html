@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090812">
+
+<title>Xenonsvis — Xenon Projects</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #090812;
+    color: white;
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    width: 650px;
+    height: 650px;
+    background: #713cff;
+    filter: blur(190px);
+    opacity: 0.13;
+    top: -300px;
+    left: 30%;
+    pointer-events: none;
+}
+
+nav {
+    height: 75px;
+    padding: 0 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    background: rgba(9,8,18,0.8);
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #a47aff;
+}
+
+.nav-label {
+    color: #aaa5bd;
+    font-size: 13px;
+}
+
+main {
+    min-height: calc(100vh - 145px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 20px;
+    position: relative;
+}
+
+.content {
+    width: 100%;
+    max-width: 950px;
+    text-align: center;
+    animation: appear 0.8s ease;
+}
+
+.label {
+    display: inline-block;
+    padding: 9px 16px;
+    border: 1px solid rgba(149,101,255,0.3);
+    background: rgba(149,101,255,0.1);
+    color: #c3aaff;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(48px, 8vw, 85px);
+    font-weight: 900;
+    letter-spacing: -4px;
+}
+
+h1 span {
+    color: #a47aff;
+}
+
+.description {
+    color: #aaa5bd;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 570px;
+    margin: 20px auto 50px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project {
+    text-align: left;
+    padding: 28px;
+    background: #12101e;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    border-color: #9565ff;
+    background: #191629;
+}
+
+.project-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background: rgba(149,101,255,0.15);
+    border-radius: 13px;
+    font-size: 25px;
+    margin-bottom: 23px;
+}
+
+.project h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.project p {
+    color: #aaa5bd;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 65px;
+}
+
+.project a {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    margin-top: 20px;
+    border-radius: 9px;
+    background: #9565ff;
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.project a:hover {
+    background: #aa85ff;
+}
+
+footer {
+    min-height: 70px;
+    padding: 20px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    gap: 15px;
+}
+
+footer p {
+    color: #777188;
+    font-size: 12px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 750px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    nav {
+        padding: 0 6%;
+    }
+
+    footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<nav>
+    <div class="logo">XENON<span>SVIS</span></div>
+    <div class="nav-label">XENON PROJECTS</div>
+</nav>
+
+<main>
+    <div class="content">
+
+        <div class="label">WELCOME TO XENON</div>
+
+        <h1>One place.<br><span>Three projects.</span></h1>
+
+        <p class="description">
+            Welcome to Xenonsvis. Discover our projects,
+            explore our applications and enter the Xenon ecosystem.
+        </p>
+
+        <div class="projects">
+
+            <div class="project">
+                <div class="project-icon">🥽</div>
+                <h2>XENONMETA</h2>
+                <p>
+                    Desktop application for managing
+                    Meta Quest VR headsets.
+                </p>
+                <a href="https://zyzzoks.github.io/Xenonmeta/">
+                    Open Xenonmeta →
+                </a>
+            </div>
+
+            <div class="project">
+                <div class="project-icon">🌐</div>
+                <h2>XENONSVIS</h2>
+                <p>
+                    Your central place for discovering
+                    Xenon projects and services.
+                </p>
+                <a href="#" onclick="return false;">
+                    Current page
+                </a>
+            </div>
+
+            <div class="project">
+                <div class="project-icon">💻</div>
+                <h2>XENONCODS</h2>
+                <p>
+                    Explore Xenoncods and its
+                    programming projects.
+                </p>
+                <a href="https://zyzzoks.github.io/Xenoncods/">
+                    Open Xenoncods →
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    <div class="logo">XENON<span>SVIS</span></div>
+    <p>© 2026 Xenon Projects. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
